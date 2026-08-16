@@ -1,0 +1,33 @@
+{
+  "simulated_days": 14,
+  "patterns_tested": 4,
+  "fragmentation_confirmed_in_controlled_run": true,
+  "specific_reproducing_pattern": "high-frequency mixed-size allocation churn with sparse long-lived survivors pinning otherwise mostly-free arenas/pages",
+  "mixed_size_churn": {
+    "start_live_mb": 42.0,
+    "end_live_mb": 43.5,
+    "live_growth_mb": 1.5,
+    "start_committed_mb": 52.0,
+    "end_committed_mb": 236.25,
+    "committed_growth_mb": 184.25,
+    "free_inside_growth_mb": 182.75,
+    "start_fragmentation_ratio": 0.19231,
+    "end_fragmentation_ratio": 0.81587,
+    "latency_growth_ms": 3.29,
+    "classification": "allocator_fragmentation"
+  },
+  "true_leak_control": {
+    "start_live_mb": 40.0,
+    "end_live_mb": 442.0,
+    "live_growth_mb": 402.0,
+    "start_committed_mb": 48.0,
+    "end_committed_mb": 477.36,
+    "committed_growth_mb": 429.36,
+    "free_inside_growth_mb": 27.36,
+    "start_fragmentation_ratio": 0.16667,
+    "end_fragmentation_ratio": 0.07407,
+    "latency_growth_ms": 4.02,
+    "classification": "genuine_live_object_growth"
+  },
+  "tests_passed": 7
+}
